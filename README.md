@@ -1,3 +1,3 @@
 # aoc26
 
-My advent-of-code-2026 solutions 
+My advent-of-code-2026 solutions.
